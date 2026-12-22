@@ -1,0 +1,38 @@
+# Synvel
+
+> Synvel builds and runs custom-built AI for small and medium-sized businesses. We connect the systems a business already uses into one AI layer, automate the manual admin and reporting end to end, and give owners live dashboards, forecasts and an AI assistant that answers from their own data, with the source behind every number.
+
+Synvel Ltd is a company registered in England and Wales (company number 17647294). Website: https://www.synvel.co.uk. Contact: elliot@synvel.co.uk. Founder: Elliot Lambrecht (https://www.linkedin.com/in/elliotlambrecht/).
+
+## What Synvel does
+
+- End-to-end workflow automation: reporting, reordering and recurring admin, done automatically and checked by people.
+- Integrated dashboards: one live view across sales, margin, stock, staffing, production and cash.
+- Planning and forecasting: rolling 12-month cash-flow forecasts, inventory and reorder plans, and rotas based on demand.
+- An AI assistant: plain-English questions answered from the business's live data, with sources.
+- The infrastructure underneath: secure, permissioned API connections to accounting, point of sale, e-commerce, payroll and rota, stock, production, CRM and spreadsheets. Where a tool has no API, Synvel builds one.
+
+## Who it is for
+
+Small and medium-sized businesses whose numbers live in several systems and spreadsheets, and who want to run the business on live data without hiring an in-house data team.
+
+## How it works
+
+1. Discovery: 5 to 10 hours of the client team's time, findings within a week.
+2. Pilot: a first automated workflow live on real-time data within 4 to 6 weeks.
+3. AI infrastructure and ongoing support: Synvel runs and extends the system as the business evolves.
+
+Fees are fixed for discovery and the pilot, then a monthly fee partly tied to the outcomes delivered. Clients own their data and everything built on it.
+
+## Client example
+
+Signorelli, a bakery and café group with several stores and in-house production: Synvel automated financial reporting and cash-flow planning, built dashboards for store profitability, operations and production, and introduced demand-based rotas.
+
+## Team background
+
+Synvel's team comes from consulting (Bain & Company), private equity (CVC Capital Partners) and high-growth tech (including Gopuff, Checkout.com, ElevenLabs and Airwallex).
+
+## Links
+
+- [Home page](https://www.synvel.co.uk/): full overview, interactive demo and FAQ
+- [Get a free review of your numbers](mailto:elliot@synvel.co.uk?subject=Free%20review%20of%20our%20numbers)
